@@ -1,0 +1,10 @@
+[project]
+name = "comfyui-auto-lora-prompt-plot"
+description = "Apply multiple LoRAs with matching trigger-word prompts in ComfyUI."
+version = "1.0.0"
+dependencies = []
+license = { file = "LICENSE" }
+
+[tool.comfy]
+DisplayName = "Auto LoRA Prompt Plot"
+Icon = ""
